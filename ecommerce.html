@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+     #main{
+        width: 100%;
+        height: 100vh;
+        background-image: url(./hero-1.jpg);
+        background-repeat: no-repeat;
+        background-size: 100% 100vh;
+        padding-top: 50px; 
+   
+     }
+    nav{
+        display:flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: white;
+        height: 80px;
+        padding-top: 10px;
+         width: 100%;
+         position: fixed;
+
+     }
+     #nav{
+        display:flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 600px;
+     }
+     #img{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      
+     }
+     a{
+        font-size: 20px;
+        color: black;
+        text-decoration: none;
+   
+     }
+     
+     main{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 50px;
+     }
+     .heading{
+        font-size: 50px;
+        font-style: bolder;
+     }
+     #b1{
+        padding: 15px 40px;
+        background-color: black;
+        color: white;
+        border-radius: 70px;
+        font-size: 20px;
+        margin-top: 10px;
+        margin-right: 100px;
+        border-color: black;
+     }
+     #s1{
+        margin-left: 120px;
+     }
+   
+    .gcontainer{
+      height: 400px;
+      width: 1200px;
+      /* background-color: black; */
+      margin-left: 170px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      column-gap: 30px;
+    }
+    
+    /* .grid{
+      border:1px solid black;
+    } */
+    #grid1{
+      grid-column-start: 1;
+      grid-column-end: 2;
+      grid-row-start: 1;
+      grid-row-end:2
+    }
+
+   #grid2{
+      grid-column-start: 2;
+      grid-column-end: 3;
+      grid-row-start: 1;
+      grid-row-end:2
+    }
+
+    .gcontainer2{
+      height: 900px;
+      width: 1200px;
+      /* background-color: black; */
+      margin-left: 170px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+      grid-template-rows: 50px 50px 300px 80px 300px 80px ;
+      color: black;
+      gap:10px 40px;
+    }
+
+    #i1{
+      grid-column-start: 1;
+      grid-column-end: 5;
+      grid-row-start: 1;
+      grid-row-end:2;
+      text-align: center;
+    }
+
+    #i2{
+      grid-column-start: 1;
+      grid-column-end: 5;
+      grid-row-start: 2;
+      grid-row-end:3;
+      text-align: center;
+    }
+
+    #i3{
+      grid-column-start: 1;
+      grid-column-end: 2;
+      grid-row-start: 3;
+      grid-row-end:4;
+    }
+
+    #i4{
+      grid-column-start: 2;
+      grid-column-end: 3;
+      grid-row-start: 3;
+      grid-row-end:4;
+    }
+
+   #i5{
+      grid-column-start: 3;
+      grid-column-end: 4;
+      grid-row-start: 3;
+      grid-row-end:4;
+    }
+
+   #i6{
+      grid-column-start: 4;
+      grid-column-end: 5;
+      grid-row-start: 3;
+      grid-row-end:4;
+    }
+
+   #i7{
+      grid-column-start: 1;
+      grid-column-end: 2;
+      grid-row-start: 4;
+      grid-row-end:5;
+    }
+
+   #i8{
+      grid-column-start: 2;
+      grid-column-end: 3;
+      grid-row-start: 4;
+      grid-row-end:5;
+    }
+    
+   #i9{
+      grid-column-start: 3;
+      grid-column-end: 4;
+      grid-row-start: 4;
+      grid-row-end:5;
+    }
+
+   #i10{
+      grid-column-start: 4;
+      grid-column-end: 5;
+      grid-row-start: 4;
+      grid-row-end:5;
+    }
+
+   #i11{
+      grid-column-start: 1;
+      grid-column-end: 2;
+      grid-row-start: 5;
+      grid-row-end:6;
+    }
+   #i12{
+      grid-column-start: 2;
+      grid-column-end: 3;
+      grid-row-start: 5;
+      grid-row-end:6;
+    }
+   #i13{
+      grid-column-start: 3;
+      grid-column-end: 4;
+      grid-row-start: 5;
+      grid-row-end:6;
+    }
+   #i14{
+      grid-column-start: 4;
+      grid-column-end: 4;
+      grid-row-start: 5;
+      grid-row-end:6;
+    }
+   #i15{
+      grid-column-start: 1;
+      grid-column-end: 2;
+      grid-row-start: 6;
+      grid-row-end:7;
+    }
+   #i16{
+      grid-column-start: 2;
+      grid-column-end: 3;
+      grid-row-start: 6;
+      grid-row-end:7;
+    }
+   #i17{
+      grid-column-start: 3;
+      grid-column-end: 4;
+      grid-row-start: 6;
+      grid-row-end:7;
+    }
+  #i18{
+      grid-column-start: 4;
+      grid-column-end: 5;
+      grid-row-start: 6;
+      grid-row-end:7;
+    }
+    p{
+      text-align: center;
+      font-size: 20px;
+    }
+    .s1{
+      color: red;
+    }
+    #img1{
+      width:1200px;
+      height:600px;
+      background-image: url(./banner3.webp);
+      background-repeat: no-repeat;
+      margin-left: 170px;
+      display: flex;
+      flex-direction: column;
+      margin-top: 80px;
+    }
+    .txt{
+      padding-left: 100px ;
+      padding-top: 100px;
+      line-height: 40px;
+    }
+    
+    #txt1{
+      text-align: center;
+      width:1200px;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: start;
+      line-height: 25px;
+      /* text-align: justify; */
+      margin-left:150px; 
+      column-gap: 10px;
+       text-align: left;  
+
+    }
+
+    #sp1{
+      font-size: 30px;
+    }
+
+    #sp2{
+      font-size: 30px;
+    }
+
+   #sp3{
+      font-size: 30px;
+    }
+  
+   .gcont1{
+      width:1000px;
+      height:800px;
+      /* background-color: black; */
+      display: grid;
+      grid-template-columns:1fr 1fr 1fr ;
+      grid-template-rows: 60px 60px 1fr 1fr;
+      gap: 10px 30px;
+      padding-left: 150px;
+      padding-top: 100px;
+      /* grid-template-areas: "hdr  hdr  hdr"
+                           "mn   mn   mn"
+                           "sd1  sd2  sd3"
+                           "ftr1 ftr2 ftr3" ; */
+
+
+   }
+
+   #it1{
+     /* grid-area: hdr; */
+    grid-column-start:1;
+    grid-column-end:4 ;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    font-size: 30px;
+    font-style: bolder;
+    text-align: center;
+   }
+   #it2{
+       /* grid-area: mn; */
+    grid-column-start:1;
+    grid-column-end:4 ;
+    grid-row-start: 2;
+    grid-row-end: 3;
+   font-size: 20px;
+    font-style: bolder;
+    text-align: center;
+   }
+   #it3{
+    grid-column-start:1;
+    grid-column-end:2 ;
+    grid-row-start: 3;
+    grid-row-end: 4;
+   }
+    #it4{
+       /* grid-area: sd2; */
+    grid-column-start:2;
+    grid-column-end:3;
+    grid-row-start: 3;
+    grid-row-end: 4;
+   }
+    #it5{
+    grid-column-start:3;
+    grid-column-end:4 ;
+    grid-row-start: 3;
+    grid-row-end: 4;
+   }
+    #it6{
+       /* grid-area: ftr1; */
+    grid-column-start:1;
+    grid-column-end:2 ;
+    grid-row-start: 4;
+    grid-row-end: 5;
+   }
+    #it7{
+       /* grid-area: ftr2; */
+    grid-column-start:2;
+    grid-column-end:3 ;
+    grid-row-start: 4;
+    grid-row-end: 5;
+   }
+    #it8{
+    grid-column-start:3;
+    grid-column-end:4 ;
+    grid-row-start: 4;
+    grid-row-end: 5;
+   }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+           <div id="img">
+              <img src="./logo.webp" alt="">
+           </div> 
+           <div id="nav">
+              <a href="">Home</a>
+              <a href="">Shop</a>
+              <a href="">New Arrivals</a>
+              <a href="">Pages</a>
+              <a href="">Contact</a>
+           </div>
+        </nav>
+    </header>
+    <div id="main">
+    <main>
+        <div class="heading">
+            <span id="s1">Creative Design </span><br>  Modern & Exclusive Furniture
+        </div>
+        <button id="b1">Shop Now</button>
+    </main>
+    </div>
+
+   <div class="gcontainer">
+   <div id="grid1" class="grid">
+      <img src="./banner1.webp" alt="">
+    </div>
+    <div id="grid2" class="grid">
+      <img src="./banner2.jpg" alt="">
+    </div>
+   </div>
+  
+   <div class="gcontainer2">
+      <div id="i1">
+         <h1>Popular Furniture</h1>
+      </div>
+      <div id="i2">
+         <h3>HOME-OFFICE</h3>
+      </div>
+      <div id="i3">
+         <img src="./product-1.webp" alt="">
+      </div>
+      <div id="i4">
+         <img src="./product-2.webp" alt="">
+      </div>
+      <div id="i5">
+         <img src="./product-4.webp" alt="">
+      </div>
+      <div id="i6">
+         <img src="./product-3.webp" alt="">
+      </div>
+      <div id="i7">
+         <p>Stylish Design Chair
+            <br><span class="s1">$190.00</span> <s>$230.00</s></p>
+      </div>
+      <div id="i8">
+         <p>Miro Dining Table
+            <br><span class="s1">$113.00</span><s>$180.00</s></p>
+      </div>
+      <div id="i9">
+         <p>Janus Table Lamp
+            <br><span class="s1">$86.00 </span><s>$150.00</s></p>
+      </div>
+      <div id="i10">
+         <p>Discus Floor and Table
+           <br><span class="s1">$290.00</span> <s>$330.00</s></p>
+      </div>
+      <div id="i11">
+         <img src="./product-5.webp" alt="">
+      </div>
+      <div id="i12">
+         <img src="./product-6.webp" alt="">
+      </div>
+      <div id="i13">
+         <img src="./product-7.webp" alt="">
+      </div>
+      <div id="i14">
+         <img src="./product-8.webp" alt="">
+      </div>
+      <div id="i15">
+         <p>Sled Mini Sideboard
+            <br>$90.00</p>
+      </div>
+      <div id="i16">
+         <p>Mega 2 Seater Sofa
+            <br><span class="s1">$390.00</span> <s>$470.00</s></p>
+      </div>
+      <div id="i17">
+         <p>Sentei Pruning Shears
+            <br> $65.00</p>
+      </div>
+      <div id="i18">
+         <p>Affordances Side Table
+            <br><span class="s1">$170.00</span> <s>$280.00</s></p>
+      </div>
+   </div>
+
+
+   <div id="img1">
+      <div class="txt">
+      <h3>DISCOUNTED UP TO 50%</h3>
+      <h1>Zigzag King Chair</h1>
+      <h3>LIMITED TIME OFEER</h3>
+      <h2>00days,00h:00m:00s</h2>
+      <h3 ><u>SHOP NOW</u></h3>
+      </div>
+   </div>
+
+   <div id="txt1">
+      <img src="./feature-1.png" alt="">
+      <div>
+      <span id="sp1">Free home delivery</span><br>
+         Provide free home delivery for<br> the all product over $100
+      </div>
+      <img src="./feature-2.png" alt="">
+      <div>
+      <span id="sp2">Quality Products</span><br>
+         We ensure the product quality<br> that is our main goal</div>
+      <img src="./feature-3.png" alt="">
+      <div>
+      <span id="sp3">3 Days Return</span><br>
+         Provide free home delivery for<br> the all product over $100
+      </div>
+   </div>
+
+   <div class="gcont1">
+      <div id="it1">Latest Post From Blog</div>
+      <div id="it2">OUR BLOG POST</div>
+
+      <div id="it3">
+          <img src="./blog-1.webp" alt="" width="400px" height="400px">
+      </div>
+      <div id="it4">
+         <img src="./blog-2.webp" alt="" width="400px" height="400px">
+      </div>
+      <div id="it5">
+         <img src="./blog-3.webp" alt="" width="400px" height="400px">
+      </div>
+      <div id="it6">08 April, 2019
+25 Likes
+28 Views<br>
+Latest Fashion Trend for Women new trens, new fashion</div>
+      <div id="it7">06 April, 2019
+42 Likes
+18 Views<br>
+Latest Fashion Trend for Women new trens, new fashion</div>
+      <div id="it8">
+         02 April, 2019
+20 Likes
+78 Views<br>
+Latest Fashion Trend for Women new trens, new fashion
+      </div>
+   </div>
+
+
+   <div style="display: flex; justify-content: center; align-items: center;">
+      <img src="./testimonial-2.webp" alt="">
+      <section>
+         <div style="display: flex; justify-content:start; align-items: center;">
+         <img src="./author-1.webp" alt="">
+         <h3>Zeniyea Henderson</h3><br>
+         <span>CTO & CO Founder, Axels</span>
+         </div>
+         <p style="text-align: left;">“I am very much happy to buy product from nelson, the provide <br>the best quality of product. Product quality is very satisfactory. Also<br> the creative design of their Furniture make me happy.”</p>
+      </section>
+   </div>
+
+   <div style="display: flex; justify-content: space-around; align-items:center; padding-left: 50px; padding-right: 50px; padding-bottom: 100px; padding-top: 100px;">
+   <img src="./brand-1.png" alt="" height="50px">
+   <img src="./brand-2.png" alt="" height="50px">
+   <img src="./brand-3.png" alt="" height="40px">
+   <img src="./brand-4.webp" alt="" height="40px">
+   <img src="./brand-5.png" alt="" height="40px">
+   </div>
+
+   <div style="display: flex; justify-content: space-around; align-items:center;">
+      <p style="font-size: 40px; font-style: bolder; line-height: 30px; text-align: left;">
+         Subscribe Our Newsletter<br>
+         <span style="font-size: 20px;" >Subscribe Today for free and save 10% <br>on your first purchase.</span>
+      </p>
+      <input placeholder="Enter your email addresss here" type="eamil" style="padding: 20px 90px;  border-color:black ;">
+   </div>
+
+   <section  style="display: flex; justify-content: space-around; align-items:center; margin-top: 100px;">
+      <div style="line-height: 30px;">
+         <h2>Opening Time</h2>
+         <h4> Mon – Fri: 8AM – 10PM</h4>
+         <h4> Sat: 9AM-8PM</h4>
+          <h4>Sun: Closed</h4>
+          <h4>We Work All The Holidays</h4>
+         </div>
+      <div style="line-height: 30px;">
+        <h2>Quick Link</h2>
+        <h4>My account</h4>
+        <h4>Wishlist</h4>
+         <h4>Order Tracking</h4>
+         <h4>Privacy Policy</h4>
+         <h4>Shipping Information</h4>
+      </div>
+      <div style="line-height: 30px;">
+         <h2>Information</h2>
+         <h4>About Us</h4>
+         <h4>Shopping Guide</h4>
+         <h4>Delivery Information</h4>
+         <h4>Privacy Policy</h4>
+         <h4>Our Store</h4>
+
+      </div>
+      <div style="line-height: 50px; text-align: right;">
+         <h1>123 Widget Street <br>Acmeville, AC-1209</h1>
+         <h3>demo@example.com
+            <br>+0123456789
+         </h3>
+
+      </div>
+   </section>
+
+   <div style="display: flex; justify-content: space-around; align-items:center; padding-top: 100px; padding-bottom: 50px;">
+      <div>
+         <p style="font-size: 15px;">©2021 <b>Nelson</b> Made with ❤️ by <b>HasThemes</b>.</p>
+      </div>
+      <img src="./payment.webp" alt="">
+   </div>
+   </body>
+</html>
+
+
+
